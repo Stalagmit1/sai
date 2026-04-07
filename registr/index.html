@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Конкурс цифровых технологий — Регистрация</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <main>
+    <section class="main__registration" id="registration">
+      <div class="main__registration__container">
+        <h2 class="main__registration__section__title">Форма регистрации</h2>
+        <p class="main__registration__section__subtitle">Заполните заявку, чтобы выбрать трек и получить подтверждение участия.</p>
+        <div class="main__registration__card">
+          <form class="main__registration__form" id="registration-form" novalidate>
+            <div class="main__registration__form__grid">
+              <div class="main__registration__field">
+                <label for="name"><i class="fas fa-user"></i> Имя *</label>
+                <input id="name" name="name" type="text" placeholder="Введите имя" autocomplete="name" />
+                <div class="main__registration__error__message" id="name-error"></div>
+              </div>
+              <div class="main__registration__field">
+                <label for="email"><i class="fas fa-envelope"></i> Email *</label>
+                <input id="email" name="email" type="email" placeholder="example@mail.ru" autocomplete="email" />
+                <div class="main__registration__error__message" id="email-error"></div>
+              </div>
+              <div class="main__registration__field">
+                <label for="phone"><i class="fas fa-phone"></i> Телефон *</label>
+                <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" />
+                <div class="main__registration__error__message" id="phone-error"></div>
+              </div>
+              <div class="main__registration__field">
+                <label for="track-select"><i class="fas fa-code-branch"></i> Выбор трека *</label>
+                <select id="track-select" name="track">
+                  <option value="">Выберите трек</option>
+                  <option value="Веб-разработка">Веб-разработка</option>
+                  <option value="Информационная безопасность">Информационная безопасность</option>
+                  <option value="Анализ данных">Анализ данных</option>
+                </select>
+                <div class="main__registration__error__message" id="track-error"></div>
+              </div>
+              <div class="main__registration__field main__registration__field__full">
+                <label class="main__registration__checkbox__field" for="agreement">
+                  <input id="agreement" name="agreement" type="checkbox" />
+                  <span> Я согласен на обработку персональных данных *</span>
+                </label>
+                <div class="main__registration__error__message" id="agreement-error"></div>
+              </div>
+            </div>
+            <div>
+              <button class="main__registration__submit__button" type="submit"><i class="fas fa-paper-plane"></i> Отправить заявку</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="main__registration__modal__overlay" id="success-modal-overlay" aria-hidden="true">
+    <div class="main__registration__modal" role="dialog" aria-modal="true" aria-labelledby="success-modal-title" tabindex="-1">
+      <button class="main__registration__modal__close" type="button" aria-label="Закрыть окно" id="modal-close-btn">
+        <i class="fas fa-times"></i>
+      </button>
+      <h3 class="main__registration__modal__title" id="success-modal-title"><i class="fas fa-check-circle"></i> Спасибо, заявка принята!</h3>
+      <div class="main__registration__modal__body">Мы свяжемся с вами. Ваши данные сохранены локально для удобства повторного заполнения формы.</div>
+    </div>
+  </div>
+</body>
+</html>

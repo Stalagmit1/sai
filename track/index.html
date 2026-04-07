@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Конкурс цифровых технологий — Треки / Номинации</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <section class="main__tracks" id="tracks">
+      <div class="main__tracks__container">
+        <h2 class="main__tracks__section__title">Треки / Номинации</h2>
+        <p class="main__tracks__section__subtitle">Выберите направление, в котором хотите проявить себя, пройти испытания и получить экспертную оценку.</p>
+        <div class="main__tracks__tracks__grid">
+          <article class="main__tracks__track__card">
+            <div class="main__tracks__track__icon" aria-hidden="true">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Веб-разработка</h3>
+            <p>Создание современных интерфейсов, работа с адаптивной вёрсткой и интерактивной логикой пользовательских сервисов.</p>
+            <button class="main__tracks__track__more" type="button" data-track="web">Подробнее <i class="fas fa-chevron-right"></i></button>
+          </article>
+          <article class="main__tracks__track__card">
+            <div class="main__tracks__track__icon" aria-hidden="true">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Информационная безопасность</h3>
+            <p>Поиск уязвимостей, защита систем, анализ рисков и моделирование безопасной цифровой инфраструктуры.</p>
+            <button class="main__tracks__track__more" type="button" data-track="security">Подробнее <i class="fas fa-chevron-right"></i></button>
+          </article>
+          <article class="main__tracks__track__card">
+            <div class="main__tracks__track__icon" aria-hidden="true">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Анализ данных</h3>
+            <p>Работа с наборами данных, поиск закономерностей и подготовка выводов, которые помогают принимать решения.</p>
+            <button class="main__tracks__track__more" type="button" data-track="data">Подробнее <i class="fas fa-chevron-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="main__tracks__modal__overlay" id="track-modal-overlay" aria-hidden="true">
+    <div class="main__tracks__modal" role="dialog" aria-modal="true" aria-labelledby="track-modal-title" tabindex="-1">
+      <button class="main__tracks__modal__close" type="button" aria-label="Закрыть окно" id="modal-close-btn">
+        <i class="fas fa-times"></i>
+      </button>
+      <h3 class="main__tracks__modal__title" id="track-modal-title"></h3>
+      <div class="main__tracks__modal__body" id="track-modal-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>

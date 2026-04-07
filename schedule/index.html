@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Конкурс цифровых технологий — Расписание</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <section class="main__schedule" id="schedule">
+      <div class="main__schedule__container">
+        <h2 class="main__schedule__section__title">Расписание</h2>
+        <p class="main__schedule__section__subtitle">Основные этапы конкурса: от регистрации до защиты проектов и награждения.</p>
+        <div class="main__schedule__card">
+          <div class="main__schedule__header">
+            <p class="main__schedule__note">Нажмите на заголовок «Дата», чтобы отсортировать события.</p>
+            <button class="main__schedule__sort__button" type="button" id="sort-date-button"><i class="fas fa-sort"></i> Дата ↕</button>
+          </div>
+          <table class="main__schedule__table">
+            <thead>
+              <tr>
+                <th>Дата</th>
+                <th>Событие</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

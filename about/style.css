@@ -1,0 +1,149 @@
+      :root {
+        --bg: #0b1020;
+        --bg-soft: #111834;
+        --surface: rgba(255, 255, 255, 0.08);
+        --surface-strong: rgba(255, 255, 255, 0.14);
+        --text: #edf2ff;
+        --text-muted: #b8c1e3;
+        --accent: #5b8cff;
+        --accent-2: #7c4dff;
+        --border: rgba(255, 255, 255, 0.12);
+        --shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+        --card-radius: 20px;
+        --container: 1200px;
+      }
+
+      body.light-theme {
+        --bg: #f4f7ff;
+        --bg-soft: #ffffff;
+        --surface: rgba(255, 255, 255, 0.8);
+        --surface-strong: #ffffff;
+        --text: #16213e;
+        --text-muted: #53627f;
+        --accent: #2563eb;
+        --accent-2: #7c3aed;
+        --border: rgba(22, 33, 62, 0.12);
+        --shadow: 0 18px 40px rgba(37, 99, 235, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.5;
+        transition: background 0.3s ease, color 0.3s ease;
+        padding: 40px 0;
+      }
+.main__about {
+  padding: 40px 0;
+}
+
+.main__about-container {
+  width: min(calc(100% - 32px), 1200px);
+  margin: 0 auto;
+}
+
+.main__about__section {
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin: 0 0 14px;
+}
+
+.main__about__section-subtitle {
+  margin: 0 0 32px;
+  color: var(--text-muted);
+  max-width: 760px;
+}
+
+.main__about__grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+.main__about__text {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  padding: 28px;
+}
+
+.main__about__text p {
+  color: var(--text-muted);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.main__about__text p:last-child {
+  margin-bottom: 0;
+}
+
+.main__tab__section__wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.main__about__tab__panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  padding: 28px;
+  flex: 1;
+  min-height: 280px;
+  margin-bottom: 20px;
+}
+
+.main__about__tabs {
+  display: flex;
+  gap: 10px;
+}
+
+.main__about__tab {
+  padding: 12px 16px;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.main__about__tab i {
+  margin-right: 8px;
+}
+
+.main__about__tab.active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border-color: transparent;
+}
+
+.main__about__tab:hover,
+.main__about__tab:focus-visible {
+  transform: translateY(-2px);
+  outline: none;
+}
+
+@media (max-width: 991px) {
+  .main__about__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .main__about {
+    padding: 32px 0;
+  }
+}
